@@ -48,7 +48,7 @@ dark-cola-mod/
 
 ## 開発環境
 
-- ARK DevKit (Unreal Engine 5.5.4)
+- ARK DevKit (Unreal Engine 5.8.3)
 - Python (Unreal Editor Python Scripting)
 
 ## ライセンス
